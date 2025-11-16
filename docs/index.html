@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>AutoVidoGen Policies</title>
+  <style>
+    body { font-family: Arial, Helvetica, sans-serif; margin: 2rem auto; max-width: 860px; line-height: 1.6; color: #1f1f1f; }
+    h1, h2 { color: #111; }
+    nav { margin-bottom: 2rem; }
+    nav a { margin-right: 1rem; color: #0064c8; text-decoration: none; font-weight: bold; }
+    nav a:hover { text-decoration: underline; }
+    section { margin-bottom: 3rem; }
+  </style>
+</head>
+<body>
+  <h1>AutoVidoGen Policies</h1>
+  <nav>
+    <a href="#tos">Terms of Service</a>
+    <a href="#privacy">Privacy Policy</a>
+  </nav>
+
+  <section id="tos">
+    <h2>Terms of Service</h2>
+    <p><em>Last updated: 16 November 2025</em></p>
+    <p>AutoVidoGen ("Service") is an internal automation toolkit that selects licensed audio, renders lyric-first promotional clips, and prepares metadata for publishing to short-form video platforms. These Terms govern how operators and collaborators ("Users") may access and use the Service.</p>
+    <ol>
+      <li><strong>Eligibility and Accounts:</strong> Only authorized team members with existing platform accounts may use the Service. Keep credentials confidential and scoped to business use.</li>
+      <li><strong>Acceptable Use:</strong> Upload only licensed audio, review metadata before approval, follow downstream platform rules, and never inject malicious content.</li>
+      <li><strong>Content Ownership:</strong> Users retain ownership of all assets. The Service receives a limited license solely to process those assets for rendering and review.</li>
+      <li><strong>Automation Outputs:</strong> Outputs are for internal review; Users are responsible for accuracy before publishing.</li>
+      <li><strong>Third-Party Integrations:</strong> TikTok, Telegram, LRCLIB, Lyrics.ovh, and FFmpeg each have their own terms that Users must honor.</li>
+      <li><strong>Data Handling:</strong> Runtime artifacts stay under the project directory; avoid storing sensitive personal data in captions.</li>
+      <li><strong>Disclaimer:</strong> The Service is provided "as is" without warranties.</li>
+      <li><strong>Limitation of Liability:</strong> Maintainers are not liable for indirect or consequential damages.</li>
+      <li><strong>Termination:</strong> Access may be revoked for policy breaches; Users may stop using the Service at any time.</li>
+      <li><strong>Modifications:</strong> Updates will be announced through repo changelog or Telegram.</li>
+      <li><strong>Contact:</strong> Reach the maintainers via the team Telegram channel or support@amusic.internal.</li>
+    </ol>
+  </section>
+
+  <section id="privacy">
+    <h2>Privacy Policy</h2>
+    <p><em>Last updated: 16 November 2025</em></p>
+    <ol>
+      <li><strong>Scope:</strong> Applies to operators using the Service on their own infrastructure; no consumer data collection.</li>
+      <li><strong>Information Processed:</strong> Audio files, rendered outputs, lyric data, Telegram usernames/chat IDs, edited metadata, and OAuth tokens.</li>
+      <li><strong>Use of Information:</strong> To analyze audio, generate metadata, deliver previews, and publish approved jobs.</li>
+      <li><strong>Legal Basis:</strong> Legitimate interests of the operating team for promotional workflows.</li>
+      <li><strong>Data Retention:</strong> Artifacts remain until manually deleted; tokens persist where you store them.</li>
+      <li><strong>Data Sharing:</strong> Limited to Telegram, TikTok, and lyric providers for functional purposes.</li>
+      <li><strong>Security:</strong> Keep machines secured, protect `.env` secrets, and rely on HTTPS APIs.</li>
+      <li><strong>Your Choices:</strong> Delete outputs, revoke messages, rotate credentials, and document telemetry changes.</li>
+      <li><strong>International Transfers:</strong> Data remains on local infrastructure; third-party APIs may route globally.</li>
+      <li><strong>Updates:</strong> Policy changes are communicated via repo changelog or team comms.</li>
+      <li><strong>Contact:</strong> privacy@amusic.internal (update with the real contact email when hosting publicly).</li>
+    </ol>
+  </section>
+</body>
+</html>
